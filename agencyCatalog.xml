@@ -1,202 +1,197 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <?xml-stylesheet type="text/xsl" href="agencyCatalog.xsl"?>
 <agency xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
-		xsi:noNamespaceSchemaLocation="agencyCatalog.xsd">
-	<agencyName name='Туристическа агенция "Ери"' />
-	
-	<catalog id="all">
-		<excursion id="1" countryId="1" regionId="1">
-			<name>СПА уикенд в Банско - 2 нощувки в СПА Ризорт Св. Иван Рилски</name>
-			<description>СПА Ризорт Св. Иван Рилски се намира в най-известния български ски курорт - Банско, само на 160 км. от София. Сгушен в прегръдките на планината и само на 10 минути от ски лифта, комплексът се състои от хотел със 113 стаи, СПА Център с площ от над 1 000 кв.м. и 4 апартаментни къщи със 162 апартамента (хотелско настаняване се предлага в 80 от тях). Архитектурата е в типичния алпийски стил, съчетан с модерен интериор от дърво, камък и много светлина. Простиращ се на площ от 16 000 кв.м., целогодишният СПА Ризорт Св. Иван Рилски е охраняем комплекс от затворен тип и разполага с вътрешен двор с детска площадка, закрит паркинг и безплатен Wi-Fi на цялата си територия.</description>
-			<destination>Банско</destination>
-			<dates>
-				<date>04.02.2022</date>
-				<date>11.02.2022</date>
-				<date>18.02.2022</date>
-			</dates>
-			<price>266</price>
-			<touristProgram>1 ден
-				Настаняване след 15:00 ч. Свободно време. Използване на включените в All Inclusive пакета услуги. Нощувка.
-							2 ден
-				Свободно време. Използване на включените в All Inclusive пакета услуги. Нощувка.
-							3 ден
-				Свободно време. Използване на включените в All Inclusive пакета услуги. Освобождаване на стаите до 12:00 ч.
-			</touristProgram>
-		</excursion>
-		
-		<excursion id="2" countryId="1" regionId="3">
-			<name>Почивка в Лещен - 2 нощувки в хотел Лещен</name>
-			<description>Хотел "Лещен" предлага на своите гости невероятен уют и спокойствие сред природата!
-				Съчетава удобствата на съвременното настаняване със старобългарската архитектура и красотата на невероятните гледки в околността.
-				Комплексът работи целогодишно и разполага с 45 помещения за настаняване, от които се разкрива прекрасна гледка към Родопа планина. Всички стаи са със самостоятелен санитарен възел, кабелна телевизия и парно отопление. Комфортните помещения в хотела са новообзаведени и предлагат на всички гости автентичност и удобство в едно.
-				Ресторантът на хотел "Лещен" предлага вкусни ястия, приготвени от качествени продукти по старите български рецепти.
-				Хотелът осигурява безплатен паркинг, открит топъл панорамен басейн (отворен за лятно ползване), релакс зона със закрит топъл панорамен басейн, вътрешно джакузи, външно джакузи, финландска сауна, парна баня и приключенски душ. Сред най-новите услуги са закрит детски кът, лоби бар, игрална зала за деца, пуро бар, кътове за четене и релакс.</description>
-			<destination>Лещен</destination>
-			<dates>
-				<date>22.03.2022</date>
-				<date>01.04.2022</date>
-			</dates>
-			<price>150</price>
-		</excursion>
-		
-		<excursion id="3" countryId="1" regionId="2">
-			<name>СПА уикенд в Хисаря - екскурзия с автобус</name>
-			<destination>София – Копривщица – Хисаря – Старосел – Пловдив – София</destination>
-			<dates>
-				<date>05.02.2022</date>
-				<date>24.02.2022</date>
-				<date>19.03.2022</date>
-			</dates>
-			<price>119</price>
-			<touristProgram>
-				1 ден
-				София – Копривщица – Хисаря
+        xsi:noNamespaceSchemaLocation="agencyCatalog.xsd">
+    <agencyName name='Travel Agency "Eri"' />
+    
+    <catalog id="all">
+        <excursion id="1" countryId="1" regionId="1">
+            <name>SPA Weekend in Bansko - 2 Nights at St. Ivan Rilski SPA Resort</name>
+            <description>SPA Resort St. Ivan Rilski is located in the most famous Bulgarian ski resort - Bansko, only 160 km from Sofia. Nestled in the mountain's embrace and just 10 minutes from the ski lift, the complex consists of a hotel with 113 rooms, a SPA Center covering over 1,000 sq.m., and 4 apartment houses with 162 apartments (hotel accommodation is offered in 80 of them). The architecture is in a typical Alpine style combined with a modern interior of wood, stone, and plenty of light. Spanning an area of 16,000 sq.m., the year-round SPA Resort St. Ivan Rilski is a secure gated complex and features a courtyard with a playground, indoor parking, and free Wi-Fi throughout its territory.</description>
+            <destination>Bansko</destination>
+            <dates>
+                <date>04.02.2022</date>
+                <date>11.02.2022</date>
+                <date>18.02.2022</date>
+            </dates>
+            <price>266</price>
+            <touristProgram>Day 1
+                Check-in after 15:00. Free time. Use of services included in the All Inclusive package. Overnight stay.
+                            Day 2
+                Free time. Use of services included in the All Inclusive package. Overnight stay.
+                            Day 3
+                Free time. Use of services included in the All Inclusive package. Room checkout by 12:00.
+            </touristProgram>
+        </excursion>
+        
+        <excursion id="2" countryId="1" regionId="3">
+            <name>Holiday in Leshten - 2 Nights at Hotel Leshten</name>
+            <description>Hotel "Leshten" offers its guests incredible comfort and tranquility in nature! It combines the conveniences of modern accommodation with old Bulgarian architecture and the beauty of incredible views in the area. The complex operates year-round and has 45 rooms, offering a wonderful view of the Rhodope Mountains. All rooms have a private bathroom, cable TV, and central heating. The comfortable rooms in the hotel are newly furnished and offer all guests authenticity and convenience in one. The restaurant at Hotel "Leshten" offers delicious dishes prepared with high-quality products according to old Bulgarian recipes. The hotel provides free parking, an outdoor warm panoramic pool (open for summer use), a relaxation area with an indoor warm panoramic pool, indoor jacuzzi, outdoor jacuzzi, Finnish sauna, steam bath, and adventure shower. New services include an indoor children's corner, lobby bar, games room for children, cigar bar, and reading/relaxation areas.</description>
+            <destination>Leshten</destination>
+            <dates>
+                <date>22.03.2022</date>
+                <date>01.04.2022</date>
+            </dates>
+            <price>150</price>
+        </excursion>
+        
+        <excursion id="3" countryId="1" regionId="2">
+            <name>SPA Weekend in Hisarya - Bus Excursion</name>
+            <destination>Sofia – Koprivshtitsa – Hisarya – Starosel – Plovdiv – Sofia</destination>
+            <dates>
+                <date>05.02.2022</date>
+                <date>24.02.2022</date>
+                <date>19.03.2022</date>
+            </dates>
+            <price>119</price>
+            <touristProgram>
+                Day 1
+                Sofia – Koprivshtitsa – Hisarya
 
-				Отпътуване в 8.00 часа от ул. "Оборище" (в участъка между пл. „Александър Невски“ и бул. „Васил Левски“) по маршрут София – Копривщица. Пешеходна обиколка на Копривщица с посещение на три къщи-музеи. Къщите са забележителни с характерната си архитектура и запазените в тях предмети: оригинално обзавеждане, стари оръжия, национални костюми, ценни бижута, образци на традиционните занаяти. Свободно време. Отпътуване за град Хисаря. Възникнал още през Античността, той се превръща в един от важните римски градове на територията на България - много са запазените обекти от онази епоха в центъра на града, като масивните укрепления, римските терми, римска гробница. Днес градът е известен със своите паркове и термални извори. Пешеходна разходка в центъра на Хисаря. Настаняване в хотел 3*. Свободно време. Нощувка.
-				
-				2 ден
-				Хисаря – Старосел – Пловдив – София
-					
-				Закуска. Свободно време за ползване на СПА центъра в хотела. Отпътуване за Старосел. Пристигане в околностите на с. Старосел, където се намира най-голямото струпване на тракийски храмове и гробници в България. Посещение на основния храм в местността Четиньова могила, разположена върху голямо възвишение, което се вижда отдалеч. Отпътуване за Пловдив. Пешеходна разходка в Стария град на Пловдив - Античният театър, църквите "Св. Богородица" и "Св. Константин и Елена", Етнографският музей. Свободно време. Отпътуване за София. Пристигане на ул. "Оборище" (в участъка между пл. „Александър Невски“ и бул. „Васил Левски“) вечерта.
-			</touristProgram>
-		</excursion>
-		
-		<excursion id="4" countryId="2">
-			<name>Почивка в ГЪРЦИЯ - ОСТРОВ КОРФУ - 7 нощувки - полет от София!</name>
-			<description>Хотел "Bella Vista" 2* (без изхранване)
+                Departure at 8:00 AM from Oborishte Street (the section between St. Alexander Nevsky Square and Vasil Levski Blvd) for the Sofia – Koprivshtitsa route. Walking tour of Koprivshtitsa with visits to three museum houses. The houses are remarkable for their characteristic architecture and preserved items: original furnishings, old weapons, national costumes, valuable jewelry, and examples of traditional crafts. Free time. Departure for the city of Hisarya. Established in Antiquity, it became one of the important Roman cities in Bulgaria - many sites from that era are preserved in the city center, such as massive fortifications, Roman baths, and a Roman tomb. Today the city is famous for its parks and thermal springs. Walking tour in the center of Hisarya. Accommodation in a 3* hotel. Free time. Overnight stay.
+                
+                Day 2
+                Hisarya – Starosel – Plovdiv – Sofia
+                    
+                Breakfast. Free time to use the hotel's SPA center. Departure for Starosel. Arrival in the vicinity of the village of Starosel, where the largest cluster of Thracian temples and tombs in Bulgaria is located. Visit to the main temple in the Chetnyova Mogila area, situated on a large hill visible from afar. Departure for Plovdiv. Walking tour of the Old Town of Plovdiv - Ancient Theater, the churches "St. Mary" and "St. Constantine and Elena," and the Ethnographic Museum. Free time. Departure for Sofia. Arrival at Oborishte St. in the evening.
+            </touristProgram>
+        </excursion>
+        
+        <excursion id="4" countryId="2">
+            <name>Holiday in GREECE - CORFU ISLAND - 7 Nights - Flight from Sofia!</name>
+            <description>Hotel "Bella Vista" 2* (No meals)
 
-			Местоположение: разположен е в курорта Беницес на остров Корфу. Хотелът се намира на 100 м от морския бряг и на 50 м от множество ресторанти и минимаркети.
+            Location: located in the resort of Benitses on the island of Corfu. The hotel is 100 m from the seashore and 50 m from numerous restaurants and mini-markets.
 
-			В хотела: ресторант, рецепция, рент-а-кар.
-			В стаите: самостоятелен санитарен възел, хладилник, телевизор, климатик.
-			Плаж: пясъчно-чакълест, на 100 м от хотела.
-			Чадъри и шезлонги на плажа: срещу допълнително заплащане - 3 евро на турист на ден.
-			</description>
-			<destination>София – Корфу – София</destination>
-			<dates>
-				<date>14.08.2022</date>
-				<date>21.08.2022</date>
-			</dates>
-			<price>790</price>
-		</excursion>
-		
-		<excursion id="5" countryId="2">
-			<name>МАЙСКИ ПРАЗНИЦИ НА ОСТРОВ САНТОРИНИ - 3 нощувки - чартърна програма!</name>
-			<description>Хотел "Veggera" 4*
-				Местоположение: намира се в селището Периса, само на 20 м от пясъчния плаж и оживената крайбрежна улица в градчето.
-				Хотелът: Изграден е в неокласически и цикладски стил. Разполага с 3 басейнa, хидромасажна вана, бар, кафе, ресторант.
-				Стаите: отличават се със светъл интериор и са оборудвани с климатик, сателитна телевизия, самостоятелен санитарен възел, телфон, малък хладилник, сешоар, балкон.
-			</description>
-			<destination>София – Санторини – София</destination>
-			<dates>
-				<date>24.05.2022</date>
-			</dates>
-			<price>608</price>
-			<touristProgram>1 ден
-				София – Санторини
-				Събиране на летище София в 08:00 ч. за директен чартърен полет на авиокомпания "Bulgaria Air" за остров Санторини в 10:00 ч. Кацане на летището на остров Санторини в 11:30 ч. Трансфер до хотела. Настаняване. Свободно време за плаж. Нощувка. (Авиокомпанията си запазва правото да прави промени в полетното разписание!)
-				
-				2 ден
-				Санторини
-				Закуска. Свободно време за плаж. По желание и предварителна заявка обиколка на остров Санторини (около 6 ч.): посещение на Пиргос - селище, изградено по склона на планината Пророк Илия, с къщи, подредени около останките от венецианска крепост; пешеходна разходка във Фира - столицата на Санторини, която отразява влиянието както на цикладската, така и на венецианската култура: търговската улица, двете катедрали (православна и католическа); свободно време с възможност за посещение на Археологическия музей, Музея на праисторическа Тира или Музея на фолклора; посещение на Имеровигли - традиционно цикладско селище, изградено по ръба на вулканичния кратер, наричано „терасата на Егейско море” поради прекрасната гледка, която се разкрива към калдерата. *препоръчителни са удобни обувки, слънчеви очила и шапки* Привечер по желание и предварителна заявка трансфер до град Иа за наблюдаване на най-красивия залез на света (около 4 ч.). *препоръчителни са удобни обувки, връхна дреха и слънчеви очила*  Връщане в хотела. Нощувка.
-				
-				3 ден
-				Санторини
-				Закуска. Свободно време за плаж. По желание екскурзия с корабче (около 6 ч.): посещение на остров Неа Камени, където може да се изкачите до кратера на все още действащия вулкан; пауза за плуване в залив около остров Палеа Камени; посещение на Тирасия - красив остров с традиционната цикладска атмосфера, където има възможност за плаж или посещение на главния град Манолас, който може да бъде достигнат пеш или на магаре - традиционен начин на придвижване на Санторини. *препоръчителни са удобни обувки, бански, слънчеви очила и шапки*  Връщане в хотела. Нощувка.
-				
-				4 ден
-				Санторини – София
-				Закуска. Освобождаване на стаите и напускане на хотела до 11.00 ч. Трансфер до летището. Отпътуване за България с директен чартърен полет на авиокомпания "Bulgaria Air" в 12:20 ч. Пристигане на летище София в 14:00 ч. (Авиокомпанията си запазва правото да прави промени в полетното разписание!)
-			</touristProgram>
-		</excursion>
-		
-		<excursion id="6" countryId="3">
-			<name>Съкровищата на Испания - със самолет, на български език!</name>
-			<destination>София – Малага – Коста дел Сол – Гибралтар – Кадис – Севиля – Кордоба – Толедо – Мадрид – Валенсия – Гранада – Малага – София</destination>
-			<dates>
-				<date>02.09.2022</date>
-				<date>23.09.2022</date>
-				<date>14.10.2022</date>
-			</dates>
-			<price>1519</price>
-		</excursion>
-		
-		<excursion id="7" countryId="4">
-			<name>Екскурзия в МЕКСИКО - Най-доброто от Мексико!</name>
-			<destination>София – Мексико Сити – Теотиуакан – Каньона Сумидеро – Сан Кристобал – Паленке – Вилаермоса – Паленке – Кампече – Ушмал – град Мерида – Чичен Итца – Плая Дел Кармен – София</destination>
-			<dates>
-				<date>28.04.2022</date>
-			</dates>
-			<price>3999</price>
-		</excursion>
-	</catalog>
-	
-	<catalog id="sortedAscending" />
-	<catalog id="sortedDescending" />
-	<catalog id="nameSorted" />
-	<catalog id="greece" />
-	<catalog id="spain" />
-	<catalog id="mexico" />
-	<catalog id="bansko" />
-	<catalog id="hisarq" />
-	<catalog id="leshten" />
-	
-	<countryList>
-		<country id="1" name="България" />
-		<country id="2" name="Гърция" />
-		<country id="3" name="Испания" />
-		<country id="4" name="Мексико" />
-	</countryList>
-	
-	<regionList>
-		<region id="1" name="Банско" />
-		<region id="2" name="Хисаря" />
-		<region id="3" name="Лещен" />
-	</regionList>
-	
-	
-	<passangersList>
-		<passanger>
-			<firstName>Гергана</firstName>
-			<lastName>Георгиева</lastName>
-			<excursionId>4</excursionId>
-			<excDate>14.08.2022</excDate>
-		</passanger>
-		
-		<passanger>
-			<firstName>Тереза</firstName>
-			<lastName>Димитрова</lastName>
-			<excursionId>6</excursionId>
-			<excDate>02.09.2022</excDate>
-		</passanger>
-		
-		<passanger>
-			<firstName>Ния</firstName>
-			<lastName>Миковска</lastName>
-			<excursionId>1</excursionId>
-			<excDate>18.02.2022</excDate>
-		</passanger>
-		
-		<passanger>
-			<firstName>Велислава</firstName>
-			<lastName>Петкова</lastName>
-			<excursionId>3</excursionId>
-			<excDate>24.02.2022</excDate>
-		</passanger>
-		
-		<passanger>
-			<firstName>Теодора</firstName>
-			<lastName>Тодорова</lastName>
-			<excursionId>1</excursionId>
-			<excDate>04.02.2022</excDate>
-		</passanger>
-		
-		<passanger>
-			<firstName>Никола</firstName>
-			<lastName>Тодоров</lastName>
-			<excursionId>1</excursionId>
-			<excDate>04.02.2022</excDate>
-		</passanger>
-	</passangersList>
-	
+            At the hotel: restaurant, reception, rent-a-car.
+            In the rooms: private bathroom, refrigerator, TV, air conditioning.
+            Beach: sandy-pebbly, 100 m from the hotel.
+            Umbrellas and sunbeds at the beach: for an additional fee - 3 EUR per tourist per day.
+            </description>
+            <destination>Sofia – Corfu – Sofia</destination>
+            <dates>
+                <date>14.08.2022</date>
+                <date>21.08.2022</date>
+            </dates>
+            <price>790</price>
+        </excursion>
+        
+        <excursion id="5" countryId="2">
+            <name>MAY HOLIDAYS ON SANTORINI ISLAND - 3 Nights - Charter Program!</name>
+            <description>Hotel "Veggera" 4*
+                Location: located in the village of Perissa, only 20 m from the sandy beach and the lively coastal street in the town.
+                The Hotel: Built in Neoclassical and Cycladic style. It features 3 pools, a hydromassage tub, bar, cafe, and restaurant.
+                The Rooms: Feature bright interiors and are equipped with air conditioning, satellite TV, private bathroom, telephone, small refrigerator, hairdryer, and balcony.
+            </description>
+            <destination>Sofia – Santorini – Sofia</destination>
+            <dates>
+                <date>24.05.2022</date>
+            </dates>
+            <price>608</price>
+            <touristProgram>Day 1
+                Sofia – Santorini
+                Gathering at Sofia Airport at 08:00 AM for a direct charter flight by "Bulgaria Air" to Santorini Island at 10:00 AM. Landing at Santorini Airport at 11:30 AM. Transfer to the hotel. Check-in. Free time for the beach. Overnight stay. (The airline reserves the right to change the flight schedule!)
+                
+                Day 2
+                Santorini
+                Breakfast. Free time for the beach. Optional Santorini island tour (approx. 6 hours) upon request: visit to Pyrgos - a village built on the slope of Prophet Elias mountain with houses arranged around the remains of a Venetian fortress; walking tour in Fira - the capital of Santorini, reflecting both Cycladic and Venetian influence; shopping street, the two cathedrals (Orthodox and Catholic); free time with optional visit to the Archaeological Museum, Museum of Prehistoric Thera, or Folklore Museum; visit to Imerovigli - a traditional Cycladic village built on the edge of the volcanic crater, called the "terrace of the Aegean" due to the magnificent view of the caldera. *Comfortable shoes, sunglasses, and hats are recommended* In the evening, optional transfer to Oia to watch the most beautiful sunset in the world (approx. 4 hours). *Comfortable shoes, a jacket, and sunglasses are recommended* Return to the hotel. Overnight stay.
+                
+                Day 3
+                Santorini
+                Breakfast. Free time for the beach. Optional boat excursion (approx. 6 hours): visit to Nea Kameni island, where you can climb to the crater of the still-active volcano; swimming break in a bay around Palea Kameni island; visit to Thirassia - a beautiful island with a traditional Cycladic atmosphere, with time for beach or visiting the main town Manolas, reachable by foot or donkey - a traditional mode of transport in Santorini. *Comfortable shoes, swimwear, sunglasses, and hats are recommended* Return to the hotel. Overnight stay.
+                
+                Day 4
+                Santorini – Sofia
+                Breakfast. Room checkout and leaving the hotel by 11:00 AM. Transfer to the airport. Departure for Bulgaria with a direct charter flight by "Bulgaria Air" at 12:20 PM. Arrival at Sofia Airport at 2:00 PM. (The airline reserves the right to change the flight schedule!)
+            </touristProgram>
+        </excursion>
+        
+        <excursion id="6" countryId="3">
+            <name>Treasures of Spain - by Plane, in English!</name>
+            <destination>Sofia – Malaga – Costa del Sol – Gibraltar – Cadiz – Seville – Cordoba – Toledo – Madrid – Valencia – Granada – Malaga – Sofia</destination>
+            <dates>
+                <date>02.09.2022</date>
+                <date>23.09.2022</date>
+                <date>14.10.2022</date>
+            </dates>
+            <price>1519</price>
+        </excursion>
+        
+        <excursion id="7" countryId="4">
+            <name>Excursion in MEXICO - The Best of Mexico!</name>
+            <destination>Sofia – Mexico City – Teotihuacan – Sumidero Canyon – San Cristobal – Palenque – Villahermosa – Palenque – Campeche – Uxmal – Merida – Chichen Itza – Playa Del Carmen – Sofia</destination>
+            <dates>
+                <date>28.04.2022</date>
+            </dates>
+            <price>3999</price>
+        </excursion>
+    </catalog>
+    
+    <catalog id="sortedAscending" />
+    <catalog id="sortedDescending" />
+    <catalog id="nameSorted" />
+    <catalog id="greece" />
+    <catalog id="spain" />
+    <catalog id="mexico" />
+    <catalog id="bansko" />
+    <catalog id="hisarq" />
+    <catalog id="leshten" />
+    
+    <countryList>
+        <country id="1" name="Bulgaria" />
+        <country id="2" name="Greece" />
+        <country id="3" name="Spain" />
+        <country id="4" name="Mexico" />
+    </countryList>
+    
+    <regionList>
+        <region id="1" name="Bansko" />
+        <region id="2" name="Hisarya" />
+        <region id="3" name="Leshten" />
+    </regionList>
+    
+    <passangersList>
+        <passanger>
+            <firstName>Gergana</firstName>
+            <lastName>Georgieva</lastName>
+            <excursionId>4</excursionId>
+            <excDate>14.08.2022</excDate>
+        </passanger>
+        
+        <passanger>
+            <firstName>Tereza</firstName>
+            <lastName>Dimitrova</lastName>
+            <excursionId>6</excursionId>
+            <excDate>02.09.2022</excDate>
+        </passanger>
+        
+        <passanger>
+            <firstName>Niya</firstName>
+            <lastName>Mikovska</lastName>
+            <excursionId>1</excursionId>
+            <excDate>18.02.2022</excDate>
+        </passanger>
+        
+        <passanger>
+            <firstName>Velislava</firstName>
+            <lastName>Petkova</lastName>
+            <excursionId>3</excursionId>
+            <excDate>24.02.2022</excDate>
+        </passanger>
+        
+        <passanger>
+            <firstName>Teodora</firstName>
+            <lastName>Todorova</lastName>
+            <excursionId>1</excursionId>
+            <excDate>04.02.2022</excDate>
+        </passanger>
+        
+        <passanger>
+            <firstName>Nikola</firstName>
+            <lastName>Todorov</lastName>
+            <excursionId>1</excursionId>
+            <excDate>04.02.2022</excDate>
+        </passanger>
+    </passangersList>
+    
 </agency>
